@@ -3,7 +3,7 @@ module github.com/LastMile-Innovations/snid
 go 1.25.0
 
 require (
-	github.com/uber/h3-go/v4 v4.4.1
+	github.com/uber/h3-go/v4 v4.5.0
 	github.com/zeebo/blake3 v0.2.4
 )
 
