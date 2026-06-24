@@ -37,7 +37,7 @@ uuid = { version = "1.0", features = ["v4", "v7"] }
 ulid = "1.0"
 ksuid = "0.2"
 xid = "1.0"
-sonyflake = "0.4"
+sonyflake = "0.5"
 cuid = "2.0"
 
 [[bench]]
