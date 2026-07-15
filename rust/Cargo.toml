@@ -34,10 +34,10 @@ uuid = { version = "1.0", optional = true }
 criterion = { version = "0.8", default-features = false }
 proptest = { version = "1.0", default-features = false, features = ["std"] }
 uuid = { version = "1.0", features = ["v4", "v7"] }
-ulid = "1.0"
+ulid = "2.0"
 ksuid = "0.2"
 xid = "1.0"
-sonyflake = "0.4"
+sonyflake = "0.5"
 cuid = "2.0"
 
 [[bench]]
